@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPICY HUT</title>
+
+    <!-- Fav Icon -->
+
+    <link rel="icon" href="assets/images/hero.png">
+
+   <!-- Bootstrap CSS -->
+
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+   <!-- Java Script -->
+
+   <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+   
+
+   <!-- Font Awesome -->
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+   <!-- Google Fonts -->
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+
+   <!-- Style Sheet -->
+
+   <link rel="stylesheet" href="assets/css/style.css">
+
+   <!-- AOS Animation Link -->
+
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+</head>
+<body>
+
+  <!-- AOS Animation Link -->
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+  
+  <!-- Nav Bar -->
+ 
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <a class="navbar-brand" href="#"><b>SPICY HUT</b></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item active">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item active">
+          <a class="nav-link" href="#menu">Menu</a>
+        </li>
+        <li class="nav-item active">
+          <a class="nav-link" href="#chefs">Chefs</a>
+        </li>
+        <li class="nav-item active">
+            <a class="nav-link" href="#booking">Book A Table</a>
+          </li>
+        <li class="nav-item active">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  
+  <!-- /Nav Bar -->
+
+  <!-- Header Section -->
+
+  <div class="container-fluid mt-5">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-5 hero mt-4" data-aos="zoom-out">
+          <img src="assets/images/hero.png" alt="" width="100%">
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-up">
+            <div class="title">
+                <h1>Enjoy Your Healthy</h1>
+                <h1>Delicious Food</h1>
+                <p data-aos="fade-up" data-aos-delay="100">Food is any substance consumed by an organism for nutritional support.</p>
+            </div>
+
+            <div class="d-flex" data-aos="fade-up" data-aos-delay="200">
+                <div id="btn">
+                    <a href="#booking">
+                        <button>Book a Table</button>
+                    </a>
+                </div>
+
+                <div id="vdo">
+                    <a href="https://www.youtube.com/watch?v=C0pLIjQG1q0"><i class="fa-regular fa-circle-play fa-2x"></i><span>Watch Video</span></a>
+                </div>
+            </div>
+        </div> 
+
+      </div>
+    </div>
+  </div>
+
+  <!-- /Header Section -->
+
+  <!-- About Section -->
+
+  <div class="container-fluid about" id="about">
+
+    <div class="about-title text-center" data-aos="fade-up">
+      <p>ABOUT US</p>
+      <h4>Learn More <span>About Us</span></h4>
+    </div>
+
+    <div class="row abtdiv mt-5">
+
+      <div class="col-lg-5 abtimg" data-aos="fade-up" data-aos-delay="100">
+        <img src="assets/images/about.png" alt="" height="100%" width="100%" class="mt-4">
+      </div>
+
+      <div class="col-lg-7 abtcontent my-auto" data-aos="fade-up" data-aos-delay="250">
+        <p id="ptag"><i>At Spicy Hut, we are dedicated to bringing you a culinary journey packed with bold flavors and exciting spices. Our passion for vibrant, spicy cuisine drives us to craft every dish with the freshest ingredients and authentic seasonings</i></p>
+           
+        <div data-aos="fade-up" data-aos-delay="300">
+          <p><i class="fa-solid fa-circle-check"></i> &nbsp; To deliver exceptional, flavorful dishes with a spicy twist.</p>
+          <p><i class="fa-solid fa-circle-check"></i> &nbsp; We bring you authentic dishes with the freshest ingredients. </p>
+          <p><i class="fa-solid fa-circle-check"></i> &nbsp; Discover the essence of spice and tradition at Spicy Hut.</p>
+
+          <p data-aos="fade-up" data-aos-delay="350">At Spicy Hut, we celebrate the art of spicy cuisine with a commitment to bold flavors and quality ingredients. Our chefs expertly blend traditional spices with fresh, local produce to create a menu that excites and delights.</p>
+        </div>
+
+        <button class="col-lg-12" id="btn" data-aos="fade-up" data-aos-delay="400">
+          <span id="span1">Book a Table</span><br>
+          <span id="span2">5589 55488 55</span>
+        </button>
+      </div>
+    </div>  
+  </div>
+
+  <!-- /About Section -->
+
+
+  <!-- Count Section -->
+
+  <div class="count text-center" data-aos="zoom-in" data-aos-delay="100">
+    <div class="container-fluid">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6">
+            <span id="spana">0</span>
+            <p>Clients</p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <span id="spanb">0</span>
+            <p>Projects</p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <span id="spanc">0</span>
+            <p>Hours Of Support</p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <span id="spand">0</span>
+            <p>Workers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+
+    var span1=document.querySelector('#spana')
+    var num1=Number(span1.innerHTML)
+    function Func1(){
+        num1=num1+1;
+        if(num1<=232){
+            span1.innerHTML=num1;
+        }
+    }
+    setInterval(Func1,40);
+
+    var span2=document.querySelector('#spanb')
+    var num2=Number(span2.innerHTML)
+    function Func2(){
+        num2=num2+1;
+        if(num2<=521){
+            span2.innerHTML=num2;
+        }
+    }
+    setInterval(Func2,18);
+
+    var span3=document.querySelector('#spanc')
+    var num3=Number(span3.innerHTML)
+    function Func3(){
+        num3=num3+1;
+        if(num3<=1453){
+            span3.innerHTML=num3;
+        }
+    }
+    setInterval(Func3,-200);
+
+    var span4=document.querySelector('#spand')
+    var num4=Number(span4.innerHTML)
+    function Func4(){
+        num4=num4+1;
+        if(num4<=32){
+            span4.innerHTML=num4;
+        }
+    }
+    setInterval(Func4,300);
+    
+  </script>
+
+  <!-- /Count Section -->
+
+  <!-- Menu Section -->
+
+  <div class="container-fluid menu text-center" id="menu">
+
+    <div class="about-title" data-aos="fade-up">
+      <p>OUR MENU</p>
+      <h4>Check Our <span> Yummy Menu</span></h4>
+    </div>
+
+    <div class="starter" data-aos="fade-up" data-aos-delay="100">
+      <h3>Starters</h3>
+
+      <div class="container menu-items mt-5" data-aos="fade-up" data-aos-delay="200">
+        <div class="row">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="card">
+              <img src="assets/images/menu/menu-item-1.png" alt="">
+              <div class="card-body">
+                <h5>Fiery Chicken Wings</h5>                    
+                <p>Chicken wings, pepper, Honey, Olive oil</p>
+                <h6>$ 321</h6>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="card">
+              <img src="assets/images/menu/menu-item-2.png" alt="">
+              <div class="card-body">
+                <h5>Korean BBQ Beef</h5>                    
+                <p>Beef, Gochujang, Soy, Sesame</p>
+                <h6>$125</h6>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <div class="card">
+              <img src="assets/images/menu/menu-item-3.png" alt="">
+              <div class="card-body">
+                <h5>Spicy Szechuan Noodles</h5>                   
+                <p>Noodles, Szechuan, peppercorns, Chilli paste</p>
+                <h6>$ 143</h6>
+              </div>
+            </div>
+          </div>
+            
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="card">
+              <img src="assets/images/menu/menu-item-4.png" alt="">
+              <div class="card-body">
+                <h5>Tangy BBQ Wings</h5>                    
+                <p>Wings, BBQ, Vinegar, Honey</p>
+                <h6>$ 215</h6>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="450">
+            <div class="card">
+              <img src="assets/images/menu/menu-item-5.png" alt="">
+              <div class="card-body">
+                <h5>Cauliflower Bites</h5>                    
+                <p>Cauliflower, Buffalo, Flour, Butter</p>
+                <h6>$ 231</h6>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="card">
+              <img src="assets/images/menu/menu-item-6.png" alt="">
+              <div class="card-body">
+                <h5>Spicy Stuffed Peppers</h5>                    
+                <p>Peppers, Rice, Ground, Tomatoes</p>
+                <h6>$ 199</h6>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- /Menu Section -->
+
+  <!-- Chefs Section -->
+
+  <div class="container-fluid chefs text-center mt-5 mb-5" id="chefs">
+
+    <div class="chef-title" data-aos="fade-up">
+      <p>CHEFS</p>
+      <h4>Our <span> Professional Chefs</span></h4>
+    </div>
+
+    <div class="container">
+      <div class="row img">
+
+        <div class="col-lg-4 col-md-6 mb-5 mt-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card">
+            <img src="assets/images/chefs/chefs-1.jpg" alt="">
+            <div class="card-body">
+              <h3 class="t-dark">Walter White</h3>
+              <p>Master Chef</p>
+              <p><i>At Spicy Hut, our culinary artistry is led by the exceptional Walter White, a master chef renowned for his innovative approach to bold flavors and spicy cuisine. With years of experience.</i></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-5 mt-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card">
+            <img src="assets/images/chefs/chefs-2.jpg" alt="">
+            <div class="card-body">
+              <h3>Sarah Jhonson</h3>
+              <p>Patissier</p>
+              <p><i>At Spicy Hut, our sweet creations are masterfully crafted by Sarah Johnson, our talented patissier. With a keen eye for detail, Sarah brings a touch of elegance to our dessert menu.</i></p>
+            </div>
+          </div>
+        </div>    
+                      
+        <div class="col-lg-4 col-md-6 mb-5 mt-3" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card">
+            <img src="assets/images/chefs/chefs-3.jpg" alt="">
+            <div class="card-body">    
+              <h3>William Anderson</h3>
+              <p>Cook</p>
+              <p><i>At Spicy Hut, the heart of our kitchen beats with the expertise of William Andrason. As our skilled cook, William brings a experience for flavor to every dish. His dedication to using the ingredients.</i></p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- /Chefs Section -->
+
+  <!-- Table Booking Section -->
+
+  <div class="container-fluid booking" id="booking">
+
+    <div class="about-title text-center" data-aos="fade-up">
+      <p>Book a Table</p>
+      <h4>Book Your <span>Stay With Us</span></h4>
+    </div>
+
+    <div class="container-fluid p-0" data-aos="fade-up" data-aos-delay="100">
+      <div class="row">
+        <div class="col-lg-4 img">
+            <img src="assets/images/reservation.jpg" alt="" width="100%" height="100%">
+        </div>
+
+        <div class="col-lg-8 bookingform container-fluid d-flex align-items-center m-0" data-aos="fade-up" data-aos-delay="200">
+          <div class="row p-3">
+
+            <div class="col-lg-4 col-md-6">
+              <input class="form-control" type="text" placeholder="Your Number">
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <input class="form-control" type="email" placeholder="Your Email">
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <input class="form-control" type="text" placeholder="Your phone">
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <input class="form-control" type="date">
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <input class="form-control" type="time">
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <input class="form-control" type="number" placeholder="# of People">
+            </div>
+            
+            <div class="col-md-12 mt-4">
+              <textarea class="form-control" rows="5" placeholder="Message"></textarea>       
+            </div>
+
+            <div class="col-md-12 text-center">
+              <button class="btn mt-3" data-aos="fade-up" data-aos-delay="250">Book a Table</button>  
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- /Table Booking Section -->
+
+  <!-- Contact Section -->
+
+  <div class="container-fluid contact mt-4" id="contact">
+
+    <div class="contact-title text-center" data-aos="fade-up">
+      <p>Contact</p>
+      <h4>Need Help?<span>Contact Us</span></h4>
+    </div>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3020.7423121307143!2d-73.94537692397047!3d40.78967897138187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2f606db35bb7b%3A0x4e7021dec8c922b3!2sSpice%20Hut!5e0!3m2!1sen!2sin!4v1727757081535!5m2!1sen!2sin" width="100%" height="250px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="col-12 mt-5" data-aos="fade-up" data-aos-delay="100"></iframe>
+        
+    <div class="container-fluid mt-5 mb-5 text-dark">
+      <div class="row">
+
+        <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="d-flex p-2 mb-5">
+            <div class="icon">
+              <i class="fa-solid fa-location-dot fa-2x"></i>
+            </div>
+            <div class="content mt-3">
+              <h5>Address</h5>
+              <p>A108 Adam Street, New York, NY 535022</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300"> 
+          <div class="d-flex p-2 mb-5">
+            <div class="icon">
+              <i class="fa-solid fa-phone fa-2x"></i>
+            </div>
+            <div class="content mt-3">
+              <h5>Call Us</h5>
+              <p>+1 5589 55488 55</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="d-flex p-2 mb-5">
+            <div class="icon">
+              <i class="fa-solid fa-envelope fa-2x"></i>
+            </div>
+            <div class="content mt-3">
+              <h5>Email Us</h5>
+              <p>info@example.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="500">
+          <div class="d-flex p-2 mb-5">
+            <div class="icon">
+              <i class="fa-solid fa-clock fa-2x"></i>
+            </div>
+            <div class="content mt-3">
+              <h5>Opening Hours</h5>
+              <p><b>Mon-Sat:</b> 11AM - 23PM; <b>Sunday:</b> Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 p-5 form" data-aos="fade-up" data-aos-delay="500">
+          <div class="row">
+  
+            <div class="col-lg-6 col-md-6 col-12 mb-4">
+              <input type="text" name="name" class="form-control" placeholder="Your Name">
+            </div>
+  
+            <div class="col-lg-6 col-md-6 col-12 mb-4 ">
+              <input type="email" class="form-control" name="email" placeholder="Your Email">
+            </div>
+  
+            <div class="col-md-12 mb-4">
+              <input type="text" class="form-control" name="subject" placeholder="Subject">
+            </div>
+  
+            <div class="col-md-12 mb-4">
+              <textarea class="form-control" name="message" rows="6" placeholder="Message"></textarea>
+            </div>
+            
+            <div class="col-md-12 text-center">
+              <button type="submit" class="btn text-light" data-aos="fade-up" data-aos-delay="550">Send Message</button>
+            </div>
+            
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- /Contact Section -->
+
+  <!-- Footer Section  -->
+
+  <footer>
+    <div class="container-fluid p-5">
+      <div class="row">
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="d-flex">
+            <div class="icon">
+              <i class="fa-solid fa-location-dot fa-2x"></i>
+            </div>
+            <div class="content ml-2">
+              <p>Address</p>
+              <p>A108 Adam Street</p>
+              <p>New York, NY 535022</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="d-flex">
+            <div class="icon">
+              <i class="fa-solid fa-phone fa-2x"></i>
+            </div>
+            <div class="content">
+              <p>Contact</p>
+              <p>Phone: +1 5589 55488 55</p>
+              <p>Email: info@example.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="d-flex">
+            <div class="icon">
+              <i class="fa-solid fa-clock fa-2x"></i>
+            </div>
+            <div class="content">
+              <p>Opening Hours</p>
+              <p>Mon-Sat: 11AM - 23PM</p>
+              <p>Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="icons">
+            <div class="head">
+              <p>Follow Us</p>
+            </div>
+            <div class="icon m-0 d-flex">
+              <div class="div">
+                <i class="fa-brands fa-facebook"></i>
+              </div>
+              <div class="div">
+                <i class="fa-brands fa-twitter"></i>
+              </div>
+              <div class="div">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+              <div class="div">
+                <i class="fa-brands fa-linkedin"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <hr>
+
+    <div class="text-center p-4">
+      <p>&copy; Copyright All Rights Reserved</p>
+      <p>developed by <span>Apsara Rose Delina</span></p>
+    </div>
+    
+  </footer>
+
+<!-- /Footer Section  -->
+
+</body>
+</html
